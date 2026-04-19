@@ -14,10 +14,6 @@ I'm focused on learning Python, mastering the Linux terminal, and building clean
 
 ---
 
-### 📊 GitHub Activity:
-![Oksmp's GitHub stats](https://vercel.app)
-
----
 
 *"Code doesn't write itself, and tea doesn't drink itself."*
 
